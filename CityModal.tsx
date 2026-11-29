@@ -1,0 +1,1 @@
+import React from 'react';export const CityModal:React.FC<{open:boolean;onClose:()=>void}>=({open,onClose})=>open?<div className="fixed inset-0 bg-black/40 grid place-items-center"><div className="bg-white p-5"><button onClick={onClose}>Close</button><p>Choose Delhi or Bengaluru in the city selector.</p></div></div>:null;

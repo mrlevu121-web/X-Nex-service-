@@ -1,0 +1,1 @@
+import React from 'react';export const Navbar:React.FC<{onOpenNotifications:()=>void}>=({onOpenNotifications})=><header className="bg-navy-800 text-white p-4 flex justify-between"><b>X NEX Services</b><button onClick={onOpenNotifications}>Notifications</button></header>;

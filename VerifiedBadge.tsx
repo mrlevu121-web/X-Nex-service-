@@ -1,0 +1,1 @@
+import React from 'react';export const VerifiedBadge:React.FC<{showDisclaimer?:boolean}>=({showDisclaimer})=><span className="text-trust-600 font-semibold">✓ X NEX Verified {showDisclaimer&&<small>Manual work-photo review only.</small>}</span>;

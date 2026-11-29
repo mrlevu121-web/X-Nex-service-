@@ -1,0 +1,1 @@
+import React from 'react';export const ChatModal:React.FC<{chatId:string|null;title:string;otherPhone?:string;onClose:()=>void}>=({chatId,title,onClose})=>chatId?<div className="fixed inset-0 bg-black/40 z-50 grid place-items-center"><div className="bg-white p-5"><b>{title}</b><button onClick={onClose}>Close</button><p>Secure chat placeholder</p></div></div>:null;
